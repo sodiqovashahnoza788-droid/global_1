@@ -1,0 +1,347 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0f172b;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  align-items: center;
+}
+
+.navbar nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.btn {
+  background: orange;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background: #0f172b;
+  color: #fff;
+  display: flex;
+  padding: 60px;
+  align-items: center;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-img img {
+  width: 400px;
+  border-radius: 50%;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  gap: 20px;
+  padding: 50px;
+  background: #f8f8f8;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  padding: 60px;
+  gap: 40px;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 10px;
+}
+
+.about-images img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.about-text h4 {
+  color: orange;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.stats h1 {
+  color: orange;
+}
+
+/* MENU */
+.menu {
+  text-align: center;
+  padding: 60px;
+}
+
+.menu h4 {
+  color: orange;
+}
+
+.menu-tabs span {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.menu-item {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.menu-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.menu-item span {
+  color: orange;
+  float: right;
+}
+
+/* RESERVATION */
+.reservation {
+  display: flex;
+  background: #0f172b;
+  color: white;
+}
+
+.video {
+  width: 50%;
+  background: url("https://images.unsplash.com/photo-1528605248644-14dd04022da1") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play {
+  background: orange;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 70px;
+  font-size: 30px;
+}
+
+.form {
+  width: 50%;
+  padding: 40px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.form button {
+  background: orange;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  color: white;
+}
+
+/* TEAM */
+.team {
+  text-align: center;
+  padding: 60px;
+}
+
+.team h4 {
+  color: orange;
+}
+
+.team-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.chef {
+  background: #f8f8f8;
+  padding: 20px;
+  width: 200px;
+}
+
+.chef img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  text-align: center;
+  padding: 60px;
+}
+
+.testimonial h4 {
+  color: orange;
+}
+
+.testimonial-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.test-card {
+  width: 300px;
+  padding: 25px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+.test-card .quote {
+  font-size: 40px;
+  color: orange;
+}
+
+.test-card.active {
+  background: orange;
+  color: white;
+}
+
+.test-card.active .quote {
+  color: white;
+}
+
+.client {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.client img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.dots {
+  margin-top: 25px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  display: inline-block;
+  margin: 0 4px;
+}
+
+.dot.active {
+  background: orange;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f172b;
+  color: #fff;
+  padding: 50px;
+}
+
+.footer-top {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.footer-top h3 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.footer-top a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin: 5px 0;
+}
+
+.social span {
+  margin-right: 10px;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter input {
+  padding: 10px;
+  flex: 1;
+}
+
+.newsletter button {
+  background: orange;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-bottom a {
+  color: #ccc;
+  margin-left: 10px;
+  text-decoration: none;
+}
